@@ -36,6 +36,8 @@ public class LampaGuiNezet extends javax.swing.JFrame {
         btnLampa7 = new javax.swing.JButton();
         btnLampa8 = new javax.swing.JButton();
         btnLampa9 = new javax.swing.JButton();
+        txtLepesekSzama = new javax.swing.JTextField();
+        jLabel1 = new javax.swing.JLabel();
         jMenuBar1 = new javax.swing.JMenuBar();
         jMenu1 = new javax.swing.JMenu();
         mnuKilepes = new javax.swing.JMenuItem();
@@ -126,6 +128,14 @@ public class LampaGuiNezet extends javax.swing.JFrame {
 
         pnlJatekterLayout.linkSize(javax.swing.SwingConstants.VERTICAL, new java.awt.Component[] {btnLampa1, btnLampa2, btnLampa3, btnLampa4, btnLampa5, btnLampa6, btnLampa7, btnLampa8, btnLampa9});
 
+        txtLepesekSzama.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtLepesekSzamaActionPerformed(evt);
+            }
+        });
+
+        jLabel1.setText("Lépések száma:");
+
         jMenu1.setText("Menü");
 
         mnuKilepes.setText("Kilépés");
@@ -150,12 +160,22 @@ public class LampaGuiNezet extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addComponent(pnlJatekter, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap())
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addGap(30, 30, 30)
+                .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(txtLepesekSzama, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(36, 36, 36))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addComponent(pnlJatekter, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, Short.MAX_VALUE))
+                .addGap(1, 1, 1)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel1)
+                    .addComponent(txtLepesekSzama, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap())
         );
 
         pack();
@@ -165,6 +185,10 @@ public class LampaGuiNezet extends javax.swing.JFrame {
     private void mnuUjJatekActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mnuUjJatekActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_mnuUjJatekActionPerformed
+
+    private void txtLepesekSzamaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtLepesekSzamaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtLepesekSzamaActionPerformed
 
     /**
      * @param args the command line arguments
@@ -211,10 +235,12 @@ public class LampaGuiNezet extends javax.swing.JFrame {
     private javax.swing.JButton btnLampa7;
     private javax.swing.JButton btnLampa8;
     private javax.swing.JButton btnLampa9;
+    private javax.swing.JLabel jLabel1;
     private javax.swing.JMenu jMenu1;
     private javax.swing.JMenuBar jMenuBar1;
     private javax.swing.JMenuItem mnuKilepes;
     private javax.swing.JMenuItem mnuUjJatek;
     private javax.swing.JPanel pnlJatekter;
+    private javax.swing.JTextField txtLepesekSzama;
     // End of variables declaration//GEN-END:variables
 }

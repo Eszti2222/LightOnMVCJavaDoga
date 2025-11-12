@@ -4,6 +4,14 @@
  */
 package nezet;
 
+import javax.swing.JButton;
+import javax.swing.JLabel;
+import javax.swing.JMenu;
+import javax.swing.JMenuBar;
+import javax.swing.JMenuItem;
+import javax.swing.JPanel;
+import javax.swing.JTextField;
+
 /**
  *
  * @author NagyEszterErzsébet(S
@@ -14,7 +22,72 @@ public class LampaGuiNezet extends javax.swing.JFrame {
      * Creates new form LampaGuiNezet
      */
     public LampaGuiNezet() {
+        
         initComponents();
+    }
+
+    public JButton getBtnLampa1() {
+        return btnLampa1;
+    }
+
+    public JButton getBtnLampa2() {
+        return btnLampa2;
+    }
+
+    public JButton getBtnLampa3() {
+        return btnLampa3;
+    }
+
+    public JButton getBtnLampa4() {
+        return btnLampa4;
+    }
+
+    public JButton getBtnLampa5() {
+        return btnLampa5;
+    }
+
+    public JButton getBtnLampa6() {
+        return btnLampa6;
+    }
+
+    public JButton getBtnLampa7() {
+        return btnLampa7;
+    }
+
+    public JButton getBtnLampa8() {
+        return btnLampa8;
+    }
+
+    public JButton getBtnLampa9() {
+        return btnLampa9;
+    }
+
+    public JLabel getjLabel1() {
+        return jLabel1;
+    }
+
+    public JMenu getjMenu1() {
+        return jMenu1;
+    }
+
+    public JMenuBar getjMenuBar1() {
+        return jMenuBar1;
+    }
+
+    public JMenuItem getMnuKilepes() {
+        return mnuKilepes;
+    }
+
+    public JMenuItem getMnuUjJatek() {
+        return mnuUjJatek;
+    }
+
+    public JPanel getPnlJatekter() {
+        return pnlJatekter;
+    }
+
+    public JTextField getTxtLepesekSzama() {
+        return txtLepesekSzama;
     }
 
     /**

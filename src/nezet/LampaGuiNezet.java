@@ -26,21 +26,145 @@ public class LampaGuiNezet extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        pnlJatekter = new javax.swing.JPanel();
+        btnLampa1 = new javax.swing.JButton();
+        btnLampa2 = new javax.swing.JButton();
+        btnLampa3 = new javax.swing.JButton();
+        btnLampa4 = new javax.swing.JButton();
+        btnLampa5 = new javax.swing.JButton();
+        btnLampa6 = new javax.swing.JButton();
+        btnLampa7 = new javax.swing.JButton();
+        btnLampa8 = new javax.swing.JButton();
+        btnLampa9 = new javax.swing.JButton();
+        jMenuBar1 = new javax.swing.JMenuBar();
+        jMenu1 = new javax.swing.JMenu();
+        mnuKilepes = new javax.swing.JMenuItem();
+        mnuUjJatek = new javax.swing.JMenuItem();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("LightON");
+
+        pnlJatekter.setBorder(javax.swing.BorderFactory.createTitledBorder("Kapcsold fel az összes lámpát!"));
+
+        btnLampa1.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa1.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa2.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa2.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa3.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa3.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa4.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa4.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa5.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa5.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa6.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa6.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa7.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa7.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa8.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa8.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        btnLampa9.setBackground(new java.awt.Color(0, 51, 255));
+        btnLampa9.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+
+        javax.swing.GroupLayout pnlJatekterLayout = new javax.swing.GroupLayout(pnlJatekter);
+        pnlJatekter.setLayout(pnlJatekterLayout);
+        pnlJatekterLayout.setHorizontalGroup(
+            pnlJatekterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlJatekterLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addGroup(pnlJatekterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekterLayout.createSequentialGroup()
+                        .addComponent(btnLampa1, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnLampa4, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnLampa8, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekterLayout.createSequentialGroup()
+                        .addComponent(btnLampa2, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnLampa3, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnLampa9, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekterLayout.createSequentialGroup()
+                        .addComponent(btnLampa5, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnLampa6, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnLampa7, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(20, 20, 20))
+        );
+
+        pnlJatekterLayout.linkSize(javax.swing.SwingConstants.HORIZONTAL, new java.awt.Component[] {btnLampa1, btnLampa2, btnLampa3, btnLampa4, btnLampa5, btnLampa6, btnLampa7, btnLampa8, btnLampa9});
+
+        pnlJatekterLayout.setVerticalGroup(
+            pnlJatekterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlJatekterLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlJatekterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnLampa1, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnLampa4, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnLampa8, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pnlJatekterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnLampa2, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnLampa3, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnLampa9, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pnlJatekterLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnLampa5, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnLampa6, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnLampa7, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap())
+        );
+
+        pnlJatekterLayout.linkSize(javax.swing.SwingConstants.VERTICAL, new java.awt.Component[] {btnLampa1, btnLampa2, btnLampa3, btnLampa4, btnLampa5, btnLampa6, btnLampa7, btnLampa8, btnLampa9});
+
+        jMenu1.setText("Menü");
+
+        mnuKilepes.setText("Kilépés");
+        jMenu1.add(mnuKilepes);
+
+        mnuUjJatek.setText("Új játék");
+        mnuUjJatek.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                mnuUjJatekActionPerformed(evt);
+            }
+        });
+        jMenu1.add(mnuUjJatek);
+
+        jMenuBar1.add(jMenu1);
+
+        setJMenuBar(jMenuBar1);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(pnlJatekter, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(pnlJatekter, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 0, Short.MAX_VALUE))
         );
 
         pack();
+        setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
+
+    private void mnuUjJatekActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mnuUjJatekActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_mnuUjJatekActionPerformed
 
     /**
      * @param args the command line arguments
@@ -78,5 +202,19 @@ public class LampaGuiNezet extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnLampa1;
+    private javax.swing.JButton btnLampa2;
+    private javax.swing.JButton btnLampa3;
+    private javax.swing.JButton btnLampa4;
+    private javax.swing.JButton btnLampa5;
+    private javax.swing.JButton btnLampa6;
+    private javax.swing.JButton btnLampa7;
+    private javax.swing.JButton btnLampa8;
+    private javax.swing.JButton btnLampa9;
+    private javax.swing.JMenu jMenu1;
+    private javax.swing.JMenuBar jMenuBar1;
+    private javax.swing.JMenuItem mnuKilepes;
+    private javax.swing.JMenuItem mnuUjJatek;
+    private javax.swing.JPanel pnlJatekter;
     // End of variables declaration//GEN-END:variables
 }
